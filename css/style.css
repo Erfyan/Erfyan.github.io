@@ -1,0 +1,122 @@
+    body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        /* HEADER & NAV */
+        header {
+            background-color: #0f172a;
+            padding: 15px 40px;
+            position: sticky;
+            top: 0;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: #38bdf8;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+            padding: 0;
+            margin: 0;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        /* HERO */
+        .hero {
+            display: flex;
+            padding: 60px 40px;
+            background-color: #f1f5f9;
+            gap: 40px;
+            background-image: url("../img/OIP.jpg");
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            border: 1px solid #ccc;
+            border-radius: 12px;
+        }
+        
+        .hero-text {
+            flex: 3;
+        }
+
+        .hero-text h1 {
+            margin-top: 0;
+        }
+
+        .hero-aside {
+            flex: 1;
+            text-align: center;
+        }
+
+        .hero-aside img {
+            width: 100%;
+            border-radius: 12px;
+        }
+
+        /* SECTION */
+        section {
+            padding: 50px 40px;
+        }
+
+        .section-title {
+            margin-bottom: 30px;
+            color: #0f172a;
+        }
+
+        /* SERVICES */
+        .services {
+            display: flex;
+            gap: 20px;
+        }
+
+        article {
+            flex: 1;
+            background-color: #e2e8f0;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        /* CONTACT */
+        .contact-box {
+            display: flex;
+            gap: 30px;
+        }
+
+        .contact-box aside {
+            flex: 1;
+            background-color: #e2e8f0;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .contact-box article {
+            flex: 2;
+        }
+
+        footer {
+            background-color: #0f172a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
